@@ -1,4 +1,4 @@
-package com.vam.rsa.MiblWebService.PremiumCalculation.dto;
+package com.vam.rsa.MiblWebService.dto.premiumcalculation;
 
 import java.io.Serializable;
 
@@ -23,7 +23,7 @@ public class MIBLQuoteResponseDto implements Serializable {
 	@JsonProperty("TP Premium")
 	private TpPremiumDetails tpPremiumDetails;
 
-	@JsonProperty("TotalPremiunAndGST")
-	private TotalPremiunAndGstDetails totalPremiunAndGST;
+	@JsonProperty("TotalPremiumAndGST")
+	private TotalPremiumAndGstDetails totalPremiumAndGST;
 
 }

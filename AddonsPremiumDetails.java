@@ -1,4 +1,4 @@
-package com.vam.rsa.MiblWebService.PremiumCalculation.dto;
+package com.vam.rsa.MiblWebService.dto.premiumcalculation;
 
 import java.io.Serializable;
 
@@ -27,6 +27,18 @@ public class AddonsPremiumDetails implements Serializable {
 	private String addonName;
 
 	@JsonProperty("ADDON_PREM_AMT")
-	private String addonPremAmt;
+	private Long addonPremAmt;
+
+	@JsonProperty("UIN")
+	private String uin;
+
+	@JsonProperty("CalculatedOn")
+	private String calculatedOn;
+
+	@JsonProperty("AddonRate")
+	private Number addonRate;
+
+	@JsonProperty("Fixed_Amt")
+	private Number fixedAmt;
 
 }

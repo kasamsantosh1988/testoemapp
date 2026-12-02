@@ -1,4 +1,4 @@
-package com.vam.rsa.MiblWebService.PremiumCalculation.dto;
+package com.vam.rsa.MiblWebService.dto.premiumcalculation;
 
 import java.io.Serializable;
 
@@ -15,81 +15,81 @@ public class TpPremiumDetails implements Serializable {
 	private static final long serialVersionUID = 1L;
 
 	@JsonProperty("ExtTPPD")
-	private String extTPPD;
+	private Long extTPPD;
 
 	@JsonProperty("BasicTPL")
-	private String basicTPL;
+	private Long basicTPL;
 
 	@JsonProperty("BifuelTPpremium")
-	private String bifuelTPpremium;
+	private Long bifuelTPpremium;
 
 	@JsonProperty("GeographicExtnTPPremium")
-	private String geographicExtnTPPremium;
+	private Long geographicExtnTPPremium;
 
 	@JsonProperty("IMT34TP")
-	private String imt34TP;
+	private Long imt34TP;
 
 	@JsonProperty("IMT45TP")
-	private String imt45TP;
+	private Long imt45TP;
 
 	@JsonProperty("IMT46TP")
-	private String imt46TP;
+	private Long imt46TP;
 
 	@JsonProperty("TotalTP")
-	private String totalTP;
+	private Long totalTP;
 
 	@JsonProperty("PACoverPremPaidDriver")
-	private String paCoverPremPaidDriver;
+	private Long paCoverPremPaidDriver;
 
 	@JsonProperty("PACoverPremOwnerDriver")
-	private String paCoverPremOwnerDriver;
+	private Long paCoverPremOwnerDriver;
 
 	@JsonProperty("PACoverPremUnnamedPerson")
-	private String paCoverPremUnnamedPerson;
+	private Long paCoverPremUnnamedPerson;
 
 	@JsonProperty("PACoverPremConductor")
-	private String paCoverPremConductor;
+	private Long paCoverPremConductor;
 
 	@JsonProperty("PACoverPremCleaner")
-	private String paCoverPremCleaner;
+	private Long paCoverPremCleaner;
 
 	@JsonProperty("PACoverPremHelper")
-	private String paCoverPremHelper;
+	private Long paCoverPremHelper;
 
 	@JsonProperty("PACoverPillionRider")
-	private String paCoverPillionRider;
+	private Long paCoverPillionRider;
 
 	@JsonProperty("PACoverUnnamedDriver")
-	private String paCoverUnnamedDriver;
+	private Long paCoverUnnamedDriver;
 
 	@JsonProperty("PATotalPremium")
-	private String paTotalPremium;
+	private Long paTotalPremium;
 
 	@JsonProperty("LLPaidDrivPremium")
-	private String llPaidDrivPremium;
+	private Long llPaidDrivPremium;
 
 	@JsonProperty("LLCleanerPremium")
-	private String llCleanerPremium;
+	private Long llCleanerPremium;
 
 	@JsonProperty("LLConductorPremium")
-	private String llConductorPremium;
+	private Long llConductorPremium;
 
 	@JsonProperty("LLHelperPremium")
-	private String llHelperPremium;
+	private Long llHelperPremium;
 
 	@JsonProperty("LLNFPPPremium")
-	private String llNFPPPremium;
+	private Long llNFPPPremium;
 
 	@JsonProperty("LLOtherEmpPremium")
-	private String llOtherEmpPremium;
+	private Long llOtherEmpPremium;
 
 	@JsonProperty("LLUnnamedPassPremium")
-	private String llUnnamedPassPremium;
+	private Long llUnnamedPassPremium;
 
 	@JsonProperty("TotalLegalLiability")
-	private String totalLegalLiability;
+	private Long totalLegalLiability;
 
 	@JsonProperty("NetLiabilityPremiumB")
-	private String netLiabilityPremiumB;
+	private Long netLiabilityPremiumB;
 
 }

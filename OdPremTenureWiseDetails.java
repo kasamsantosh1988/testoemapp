@@ -1,4 +1,4 @@
-package com.vam.rsa.MiblWebService.PremiumCalculation.dto;
+package com.vam.rsa.MiblWebService.dto.premiumcalculation;
 
 import java.io.Serializable;
 import java.util.List;
@@ -16,90 +16,90 @@ public class OdPremTenureWiseDetails implements Serializable {
 	private static final long serialVersionUID = 1L;
 
 	@JsonProperty("Tenure")
-	private String tenure;
+	private Integer tenure;
 
 	@JsonProperty("TariffRate")
-	private String tariffRate;
+	private Double tariffRate;
 
 	@JsonProperty("ODDiscPer")
-	private String odDiscPer;
+	private Double odDiscPer;
 
 	@JsonProperty("VehiclePremium")
-	private String vehiclePremium;
+	private Long vehiclePremium;
 
 	@JsonProperty("TrailerPremium")
-	private String trailerPremium;
+	private Long trailerPremium;
 
 	@JsonProperty("OverturnCover")
-	private String overturnCover;
+	private Long overturnCover;
 
 	@JsonProperty("ElectricAccPremium")
-	private String electricAccPremium;
+	private Long electricAccPremium;
 
 	@JsonProperty("NonElectricAccPremium")
-	private String nonElectricAccPremium;
+	private Long nonElectricAccPremium;
 
 	@JsonProperty("BifuelKitPremium")
-	private String bifuelKitPremium;
+	private Long bifuelKitPremium;
 
 	@JsonProperty("NetODpremium")
-	private String netODpremium;
+	private Long netODpremium;
 
 	@JsonProperty("GeogaphicExtnPremium")
-	private String geogaphicExtnPremium;
+	private Long geogaphicExtnPremium;
 
 	@JsonProperty("HandicapDisPremium")
-	private String handicapDisPremium;
+	private Long handicapDisPremium;
 
 	@JsonProperty("IMT23Premium")
-	private String imt23Premium;
+	private Long imt23Premium;
 
 	@JsonProperty("IMT33Premium")
-	private String imt33Premium;
+	private Long imt33Premium;
 
 	@JsonProperty("IMT34Premium")
-	private String imt34Premium;
+	private Long imt34Premium;
 
 	@JsonProperty("IMT35Premium")
-	private String imt35Premium;
+	private Long imt35Premium;
 
 	@JsonProperty("IMT43Premium")
-	private String imt43Premium;
+	private Long imt43Premium;
 
 	@JsonProperty("IMT44Premium")
-	private String imt44Premium;
+	private Long imt44Premium;
 
 	@JsonProperty("VoluntaryDisc")
-	private String voluntaryDisc;
+	private Long voluntaryDisc;
 
 	@JsonProperty("AADiscAmount")
-	private String aaDiscAmount;
+	private Long aaDiscAmount;
 
 	@JsonProperty("AntiTheftDiscAmount")
-	private String antiTheftDiscAmount;
+	private Long antiTheftDiscAmount;
 
 	@JsonProperty("NCBPer")
-	private String ncbPer;
+	private Long ncbPer;
 
 	@JsonProperty("NCBAmount")
-	private String ncbAmount;
+	private Long ncbAmount;
 
 	@JsonProperty("AddonsPremium")
 	private List<AddonsPremiumDetails> addonsPremium;
 
 	@JsonProperty("Telematics_ODDiscPer")
-	private String telematics_ODDiscPer;
+	private Long telematics_ODDiscPer;
 
 	@JsonProperty("AddonDiscountPer")
-	private String addonDiscountPer;
+	private Long addonDiscountPer;
 
 	@JsonProperty("BreakinLoadingPer")
-	private String breakinLoadingPer;
+	private Long breakinLoadingPer;
 
 	@JsonProperty("LT_Discount_Percentage")
-	private String ltDiscountPercentage;
+	private Long ltDiscountPercentage;
 
 	@JsonProperty("CompDeductibles")
-	private String compDeductibles;
+	private Long compDeductibles;
 
 }

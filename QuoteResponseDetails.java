@@ -1,4 +1,4 @@
-package com.vam.rsa.MiblWebService.PremiumCalculation.dto;
+package com.vam.rsa.MiblWebService.dto.premiumcalculation;
 
 import java.io.Serializable;
 
@@ -21,7 +21,7 @@ public class QuoteResponseDetails implements Serializable {
 	private String insQuoteNo;
 
 	@JsonProperty("QuoteStatus")
-	private String quoteStatus;
+	private Integer quoteStatus;
 
 	@JsonProperty("ProcessedDate")
 	private String processedDate;

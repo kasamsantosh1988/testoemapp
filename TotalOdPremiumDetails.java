@@ -1,4 +1,4 @@
-package com.vam.rsa.MiblWebService.PremiumCalculation.dto;
+package com.vam.rsa.MiblWebService.dto.premiumcalculation;
 
 import java.io.Serializable;
 import java.util.List;
@@ -22,24 +22,24 @@ public class TotalOdPremiumDetails implements Serializable {
 	private List<OdPremTenureWiseDetails> odPremTenureWise;
 
 	@JsonProperty("TotalVehiclePremium")
-	private String totalVehiclePremium;
+	private Long totalVehiclePremium;
 
 	@JsonProperty("TotalTrailerPremium")
-	private String totalTrailerPremium;
+	private Long totalTrailerPremium;
 
 	@JsonProperty("TotalOverturnCover")
-	private String totalOverturnCover;
+	private Long totalOverturnCover;
 
 	@JsonProperty("TotalElectricAccPremium")
-	private String totalElectricAccPremium;
+	private Long totalElectricAccPremium;
 
 	@JsonProperty("TotalNonElectricAccPremium")
-	private String totalNonElectricAccPremium;
+	private Long totalNonElectricAccPremium;
 
 	@JsonProperty("TotalBifuelKitPremium")
-	private String totalBifuelKitPremium;
+	private Long totalBifuelKitPremium;
 
 	@JsonProperty("TotalNetODpremium")
-	private String totalNetODpremium;
+	private Long totalNetODpremium;
 
 }

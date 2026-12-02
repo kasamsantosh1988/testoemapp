@@ -1,4 +1,4 @@
-package com.vam.rsa.MiblWebService.PremiumCalculation.dto;
+package com.vam.rsa.MiblWebService.dto.premiumcalculation;
 
 import java.io.Serializable;
 import java.util.List;
@@ -50,5 +50,8 @@ public class MIBLQuoteRequestDto implements Serializable {
 
 	@JsonProperty("Dealer")
 	private DealerDetails dealer;
+
+	@JsonProperty("TieupCode")
+	private TieUpCodeDetails tieUpCodeDetails;
 
 }
